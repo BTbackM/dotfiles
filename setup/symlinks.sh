@@ -50,3 +50,11 @@ echo -e "Linked Zed config to ${BLUE}~/.config/zed${NC}"
     "$HOME/.config/wezterm"
 
 echo -e "Linked WezTerm config to ${BLUE}~/.config/wezterm${NC}"
+
+for item in settings.json CLAUDE.md agents skills/rv; do
+    "$dotfiles_dir/config/bin/create_symlink" \
+        "$dotfiles_dir/config/claude/$item" \
+        "$HOME/.claude/$item"
+done
+
+echo -e "Linked Claude config to ${BLUE}~/.claude${NC}"

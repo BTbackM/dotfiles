@@ -46,3 +46,8 @@ alias ys='yarn start'
 alias yi='yarn install'
 alias yt='yarn test'
 alias ytw='yarn test:watch'
+
+# Claude
+alias cl="claude"
+alias clp="claude --permission-mode plan"
+alias clr="claude --agent reviewer"
