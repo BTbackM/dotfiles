@@ -49,5 +49,7 @@ alias ytw='yarn test:watch'
 
 # Claude
 alias cl="claude"
+alias claude-work="CLAUDE_CONFIG_DIR=$HOME/.claude-work claude"
+alias claude-personal="CLAUDE_CONFIG_DIR=$HOME/.claude-personal claude"
 alias clp="claude --permission-mode plan"
 alias clr="claude --agent reviewer"
