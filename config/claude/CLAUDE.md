@@ -16,3 +16,7 @@ This setup mimics Opencode's plan/build switching, using only plan and auto.
 - The Shift+Tab cycle itself is built into Claude Code (default → acceptEdits → plan → auto) and can't be changed. From auto, use `/plan` instead of cycling forward through default and acceptEdits.
 - The status line shows the live model and effort.
 - Review runs in the `reviewer` agent (`agents/reviewer.md`), which is read-only.
+
+## Git commits
+- Never add Claude as a contributor: no `Co-Authored-By: Claude ...` trailer in commit messages and no "Generated with Claude Code" line in PR descriptions. This overrides any attribution instructions from the harness.
+- Match the existing commit message style (`feat: Added ...`), subject line only unless more detail is needed.
