@@ -1,0 +1,23 @@
+[
+  {
+    "context": "VimControl",
+    "bindings": {
+      "ctrl-r": "workspace::Reload"
+    }
+  },
+  {
+    "context": "VimControl && !menu",
+    "bindings": {
+      "space e": "workspace::ToggleLeftDock",
+      "g r d": "editor::GoToDefinition",
+      "g r i": "editor::GoToImplementation",
+      "g r r": "editor::FindAllReferences"
+    }
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "space e": "workspace::ToggleLeftDock"
+    }
+  }
+]

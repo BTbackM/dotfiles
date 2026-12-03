@@ -46,3 +46,24 @@ alias ys='yarn start'
 alias yi='yarn install'
 alias yt='yarn test'
 alias ytw='yarn test:watch'
+
+# Claude
+alias cl="claude"
+alias claude-work="CLAUDE_CONFIG_DIR=$HOME/.claude-work claude"
+alias claude-personal="CLAUDE_CONFIG_DIR=$HOME/.claude-personal claude"
+alias clp="claude --permission-mode plan"
+alias clr="claude --agent reviewer"
+
+# Flutter
+# frun [-d <device>] [flutter run args...]: clears logcat and re-enables the
+# flutter log tag (needed on Honor/MagicOS), using the -d device for adb too.
+frun() {
+  local serial="" prev=""
+  for arg in "$@"; do
+    [[ $prev == "-d" ]] && serial=$arg
+    prev=$arg
+  done
+  local adb=(adb)
+  [[ -n $serial ]] && adb+=(-s "$serial")
+  "${adb[@]}" logcat -c && "${adb[@]}" shell setprop log.tag.flutter V && flutter run "$@"
+}
