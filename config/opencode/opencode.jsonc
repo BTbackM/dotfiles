@@ -1,0 +1,14 @@
+{"mcp":{"engram":{"command":["{env:HOME}/go/bin/engram","mcp","--tools=agent"],"enabled":true,"type":"local"}},
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    "@slkiser/opencode-quota"
+  ],
+  "provider": {
+    // Detected openai authentication; opencode-quota added this global provider declaration.
+    "openai": {},
+    // Detected opencode-go authentication; opencode-quota added this global provider declaration.
+    "opencode-go": {},
+    // Detected opencode authentication; opencode-quota added this global provider declaration.
+    "opencode": {}
+  }
+}

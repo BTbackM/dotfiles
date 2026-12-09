@@ -142,8 +142,10 @@ if [[ ${enabled[wezterm]} == 1 ]]; then
 fi
 
 if [[ ${enabled[opencode]} == 1 ]]; then
-    link "$dotfiles_dir/config/opencode/commands" "$HOME/.config/opencode/commands"
-    echo -e "Linked OpenCode commands to ${BLUE}~/.config/opencode/commands${NC}"
+    for item in commands opencode.jsonc cli.json opencode-quota; do
+        link "$dotfiles_dir/config/opencode/$item" "$HOME/.config/opencode/$item"
+    done
+    echo -e "Linked OpenCode config to ${BLUE}~/.config/opencode${NC}"
 fi
 
 if [[ ${enabled[claude-work]} == 1 ]]; then
