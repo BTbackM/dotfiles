@@ -1,6 +1,7 @@
 ---
 description: Group uncommitted changes into related commits using the repository's existing commit message style
-model: opencode-go/claude-haiku-5-5
+model: opencode-go/claude-haiku-5-5#medium
+subagent: true
 ---
 
 # Commit changes
