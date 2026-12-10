@@ -1,5 +1,3 @@
-// @slkiser/opencode-quota settings. Only changed keys are needed.
-// Edit with /quota_settings in the TUI, or by hand.
 {
   "layout": {
     "bar": "none",

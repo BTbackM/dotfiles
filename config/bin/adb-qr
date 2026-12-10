@@ -1,7 +1,5 @@
 #!/bin/bash
-# Pair an Android phone for wireless debugging by QR code (same flow as Android Studio).
-# Phone: Developer options -> Wireless debugging -> Pair device with QR code, then scan.
-# Phone and computer must be on the same Wi-Fi (pairing is discovered via mDNS).
+# Pair an Android phone for wireless debugging by QR code (both must be on the same Wi-Fi).
 
 set -e
 
@@ -17,7 +15,6 @@ for _ in $(seq 120); do
   if [[ -n $addr ]]; then
     adb pair "$addr" "$pass"
     sleep 2
-    # Connect to the phone's wireless debugging port now that it trusts this computer.
     ip="${addr%:*}"
     conn="$(adb mdns services 2>/dev/null | awk -v ip="$ip" '/_adb-tls-connect/ && index($NF, ip":") == 1 {print $NF; exit}')"
     [[ -n $conn ]] && adb connect "$conn"

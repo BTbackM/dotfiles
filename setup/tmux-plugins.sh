@@ -25,11 +25,9 @@ else
     git clone --depth 1 https://github.com/tmux-plugins/tpm "$tpm_dir"
 fi
 
-# Every `set -g @plugin 'user/repo'` line in the config
 plugins=$(awk '/^[ \t]*set(-option)? +-g +@plugin/ { gsub(/'"'"'/, ""); gsub(/"/, ""); print $4 }' "$tmux_conf")
 
 for plugin in $plugins; do
-    # Branches (`user/repo#branch`) and full git URLs are left to TPM
     if [[ $plugin == *'#'* || $plugin == *'://'* ]]; then
         echo -e "${RED}$plugin is not a plain user/repo name, install it inside tmux with prefix + I${NC}"
         exit 1

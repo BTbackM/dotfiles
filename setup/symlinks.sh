@@ -6,7 +6,6 @@ dotfiles_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 
 source "$dotfiles_dir/config/bin/colors"
 
-# name:default (1 = enabled, 0 = disabled)
 sections=(git:0 hypr:1 zsh:1 alacritty:1 tmux:1 zed:1 wezterm:1 opencode:1 claude-work:1 claude-personal:1)
 
 declare -A enabled

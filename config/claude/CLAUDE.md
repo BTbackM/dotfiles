@@ -17,6 +17,11 @@ This setup mimics Opencode's plan/build switching, using only plan and auto.
 - The status line shows the live model and effort.
 - Review runs in the `reviewer` agent (`agents/reviewer.md`), which is read-only.
 
+## Code comments
+- Don't add comments by default. Only add one when the code can't show something important: a non-obvious reason, a workaround or a risk.
+- One line at most. Never restate what the code does.
+- Leave existing comments, section labels and TODOs alone unless asked, or unless your change makes them wrong.
+
 ## Git commits
 - Never add Claude as a contributor: no `Co-Authored-By: Claude ...` trailer in commit messages and no "Generated with Claude Code" line in PR descriptions. This overrides any attribution instructions from the harness.
 - Match the existing commit message style (`feat: Added ...`), subject line only unless more detail is needed.
