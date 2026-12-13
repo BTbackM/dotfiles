@@ -59,6 +59,7 @@ They differ when the destination is an existing directory. `copy` always places 
 - **Waybar and Hyprland**: `hyprland.lua` starts Waybar and exposes the plugin as the global `smw`. Waybar's workspace scrolling calls `smw.cycle_workspaces(...)` through `hyprctl dispatch`, so keep the `_G.smw` line.
 - **Hyprland and Alacritty**: `window-rules.lua` sets the opacity for the `Alacritty` window class, on top of Alacritty's own `opacity`.
 - **Hyprland and Spotify**: `functions.lua` and `window-rules.lua` both rely on the window class `Spotify` and the special workspace `spotify`.
+- **Hyprland's `PATH`**: it only has the system directories, so commands in `~/.cargo/bin` or `~/.local/bin` need a full path in `exec_cmd`.
 - **tmux and `config/bin`**: the `C-j` binding calls `session_fzf`, which must be on `PATH`.
 - **tmux and TPM**: `tmux.conf` runs `~/.tmux/plugins/tpm/tpm`. `setup/tmux-plugins.sh` reads the `@plugin` lines from the linked `~/.tmux.conf`, so link tmux first.
 - **zsh load order**: `zshrc` loads oh-my-zsh, then `zshrc.path`, `zshrc.alias` and `zshrc.dev`.
