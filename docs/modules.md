@@ -13,7 +13,7 @@ What each file does. For destinations and dependencies, see [architecture.md](ar
 | `settings.lua` | Gaps, layout, input and decoration |
 | `window-rules.lua` | Per-window rules |
 | `mappings.lua` | All keybindings, plus the default terminal, browser and menu |
-| `functions.lua` | Swaps window contents between workspaces or monitors |
+| `functions.lua` | Swaps window contents between workspaces or monitors, and toggles the Spotify window |
 | `workspace_config.lua` | Workspaces per monitor and monitor priority |
 | `hyprpaper.conf` | Wallpaper |
 | `.luarc.json` | Points the Lua language server at Hyprland's stubs |
@@ -93,7 +93,6 @@ New files in `commands/` are picked up automatically.
 | `colors` | Colour variables, meant to be sourced |
 | `adb-qr` | Pairs an Android phone for wireless debugging by QR code |
 | `session_fzf` | Switches tmux session with fzf |
-| `spotify_tmux` | Opens `spotify_player` in a tmux popup |
 | `create_release` | Unfinished |
 
 Run `setup/binaries.sh` after adding a command so it gets linked.

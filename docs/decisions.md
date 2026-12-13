@@ -24,6 +24,9 @@ The plugin was briefly used through `hyprpm` and its compiled API. It is now loa
 ### Swap functions use the plugin's resolver
 Each monitor has its own set of workspaces. `functions.lua` asks the plugin which real workspace an index refers to, so swaps stay on the right monitor.
 
+### Spotify in a special workspace
+Closing the Spotify app quits it and stops the music, so `SUPER + P` hides its window instead. This replaced a tmux popup running `spotify_player`: Spotify refuses the audio keys that player needs (`error audio key 0 1`, [librespot #1649](https://github.com/librespot-org/librespot/issues/1649)). `ncspot` and `spotifyd` use the same library.
+
 ### One file per concern
 The original single `hyprland.lua` was split into monitors, settings, window rules and mappings.
 

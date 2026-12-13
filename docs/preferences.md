@@ -13,7 +13,7 @@ Personal choices to match when extending the setup. The config files hold the ex
 | Multiplexer | tmux |
 | Shell | zsh with oh-my-zsh, `robbyrussell` theme |
 | Editor | Neovim as `$EDITOR` (its config isn't in this repo); Zed as GUI editor |
-| Browser | Brave |
+| Browser / music | Brave / Spotify app |
 | System monitor / file manager | btop / ranger |
 | AI agents | Claude Code and OpenCode, with engram for memory |
 | Development | Flutter and Android, Node (NVM, pnpm, Yarn), Angular, Docker |
@@ -41,6 +41,7 @@ Personal choices to match when extending the setup. The config files hold the ex
 | `SUPER` + number | Go to workspace; `SHIFT` sends the window, `ALT` swaps contents |
 | `SUPER` + `SHIFT` + `M` | Swap contents between monitors |
 | `SUPER` + `SHIFT` + `J` / `K` | Move the window to the previous / next monitor |
+| `SUPER` + `P` | Show or hide Spotify, which keeps playing while hidden; `SUPER` + `Q` quits it |
 | `SUPER` + `S` | Region screenshot; `SHIFT` copies only, `ALT` captures a window |
 
 The pattern: plain `SUPER` acts, `SHIFT` moves the window or gives a variant, and `ALT` gives a second variant.
@@ -52,7 +53,7 @@ The pattern: plain `SUPER` acts, `SHIFT` moves the window or gives a variant, an
 | prefix + `\|` / `-` | Split side by side / stacked |
 | `Alt` + arrows | Move between panes, no prefix |
 | `Alt` + `n` / `p` | Next / previous window, no prefix |
-| prefix + `Ctrl-j` / `Ctrl-p` | Session picker / Spotify popup |
+| prefix + `Ctrl-j` | Session picker |
 | prefix + `r` | Reload the config |
 | prefix + `Ctrl-s` / `Ctrl-r` | Save / restore sessions (tmux-resurrect defaults) |
 

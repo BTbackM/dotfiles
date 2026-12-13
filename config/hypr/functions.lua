@@ -107,4 +107,12 @@ function M.swap_monitor_contents()
 	focus_window(next_focus)
 end
 
+function M.toggle_spotify()
+	if #hl.get_windows({ class = "Spotify" }) == 0 then
+		hl.dispatch(hl.dsp.exec_cmd("spotify"))
+		return
+	end
+	hl.dispatch(hl.dsp.workspace.toggle_special("spotify"))
+end
+
 return M

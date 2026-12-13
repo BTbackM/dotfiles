@@ -58,7 +58,8 @@ They differ when the destination is an existing directory. `copy` always places 
 - **Hyprland and its plugin**: `hyprland.lua`, `mappings.lua` and `functions.lua` all `require` `config/hypr/plugins/split-monitor-workspaces`, a local clone of <https://github.com/zjeffer/split-monitor-workspaces>. Without it the config doesn't load.
 - **Waybar and Hyprland**: `hyprland.lua` starts Waybar and exposes the plugin as the global `smw`. Waybar's workspace scrolling calls `smw.cycle_workspaces(...)` through `hyprctl dispatch`, so keep the `_G.smw` line.
 - **Hyprland and Alacritty**: `window-rules.lua` sets the opacity for the `Alacritty` window class, on top of Alacritty's own `opacity`.
-- **tmux and `config/bin`**: the `C-p` and `C-j` bindings call `spotify_tmux` and `session_fzf`, which must be on `PATH`.
+- **Hyprland and Spotify**: `functions.lua` and `window-rules.lua` both rely on the window class `Spotify` and the special workspace `spotify`.
+- **tmux and `config/bin`**: the `C-j` binding calls `session_fzf`, which must be on `PATH`.
 - **tmux and TPM**: `tmux.conf` runs `~/.tmux/plugins/tpm/tpm`. `setup/tmux-plugins.sh` reads the `@plugin` lines from the linked `~/.tmux.conf`, so link tmux first.
 - **zsh load order**: `zshrc` loads oh-my-zsh, then `zshrc.path`, `zshrc.alias` and `zshrc.dev`.
 - **Claude aliases**: `clr` needs the `reviewer` agent. `claude-work` and `claude-personal` select a profile through `CLAUDE_CONFIG_DIR`.

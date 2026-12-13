@@ -20,6 +20,9 @@ hl.bind(
 hl.bind(mainMod .. " + SHIFT + M", function()
 	functions.swap_monitor_contents()
 end)
+hl.bind(mainMod .. " + P", function()
+	functions.toggle_spotify()
+end)
 
 -- Workspaces
 for i = 1, smw.get_amount_of_workspaces() do

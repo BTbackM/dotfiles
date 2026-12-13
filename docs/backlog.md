@@ -9,11 +9,6 @@ Known bugs and possible improvements. Delete an item once it's solved. Suggested
   - Problem: the `grep` pattern contains literal quotes, so it never matches and nothing is filtered out.
   - Fix: `grep -vxF "$(tmux display-message -p '#S')"`
 
-- [ ] **`spotify_tmux` never detects the Spotify session**
-  - Where: `config/bin/spotify_tmux:3`
-  - Problem: tmux doesn't expand `#{session_name}` inside a script, so the check compares literal text and is always false.
-  - Fix: compare `"$(tmux display-message -p '#S')"` with `spotify`.
-
 - [ ] **The Docker test image has the same name as its base**
   - Where: `docker-compose.yml:3`
   - Problem: the built image is tagged `archlinux:latest`, which replaces the official image locally.
