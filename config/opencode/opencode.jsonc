@@ -1,0 +1,11 @@
+{"mcp":{"engram":{"command":["{env:HOME}/go/bin/engram","mcp","--tools=agent"],"enabled":true,"type":"local"}},
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    "@slkiser/opencode-quota"
+  ],
+  "provider": {
+    "openai": {},
+    "opencode-go": {},
+    "opencode": {}
+  }
+}

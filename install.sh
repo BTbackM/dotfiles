@@ -15,7 +15,6 @@ BBLUE='\033[1;34m'
 BMAGENTA='\033[1;35m'
 NC='\033[0m'
 
-# Check if the script is running as root
 if [[ $EUID -ne 0 ]]; then
    echo -e "This script must be run as ${BRED}root${NC}"
    exit 1
@@ -23,8 +22,6 @@ fi
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-# Setup scripts
 chmod +x $DOTFILES_DIR/setup/packages.sh
 
-# Run setup scripts
 bash $DOTFILES_DIR/setup/packages.sh

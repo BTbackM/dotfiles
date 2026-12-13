@@ -1,0 +1,23 @@
+{
+  "layout": {
+    "bar": "none",
+    "barWidth": 6,
+    "labelWidth": 10,
+    "providerGap": 0
+  },
+  "sidebar": {
+    "hidden": [
+      "zai",
+      "opencode"
+    ]
+  },
+  "providers": {
+    "off": [
+      "opencode",
+      "zai"
+    ]
+  },
+  "colors": {
+    "good": "accent"
+  }
+}

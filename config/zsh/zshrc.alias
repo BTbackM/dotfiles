@@ -55,8 +55,7 @@ alias clp="claude --permission-mode plan"
 alias clr="claude --agent reviewer"
 
 # Flutter
-# frun [-d <device>] [flutter run args...]: clears logcat and re-enables the
-# flutter log tag (needed on Honor/MagicOS), using the -d device for adb too.
+# Re-enables the flutter log tag, needed on Honor/MagicOS
 frun() {
   local serial="" prev=""
   for arg in "$@"; do

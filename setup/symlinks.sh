@@ -6,8 +6,7 @@ dotfiles_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 
 source "$dotfiles_dir/config/bin/colors"
 
-# name:default (1 = enabled, 0 = disabled)
-sections=(git:0 hypr:1 zsh:1 alacritty:1 tmux:1 zed:1 wezterm:1 claude-work:1 claude-personal:1)
+sections=(git:0 hypr:1 zsh:1 alacritty:1 tmux:1 zed:1 wezterm:1 opencode:1 claude-work:1 claude-personal:1)
 
 declare -A enabled
 for entry in "${sections[@]}"; do
@@ -139,6 +138,13 @@ fi
 if [[ ${enabled[wezterm]} == 1 ]]; then
     link "$dotfiles_dir/config/wezterm" "$HOME/.config/wezterm"
     echo -e "Linked WezTerm config to ${BLUE}~/.config/wezterm${NC}"
+fi
+
+if [[ ${enabled[opencode]} == 1 ]]; then
+    for item in commands opencode.jsonc cli.json opencode-quota; do
+        link "$dotfiles_dir/config/opencode/$item" "$HOME/.config/opencode/$item"
+    done
+    echo -e "Linked OpenCode config to ${BLUE}~/.config/opencode${NC}"
 fi
 
 if [[ ${enabled[claude-work]} == 1 ]]; then
